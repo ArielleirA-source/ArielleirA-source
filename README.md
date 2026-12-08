@@ -1,1 +1,1 @@
-just making python things
+שלץ ואשר מה אתם עושים פה
